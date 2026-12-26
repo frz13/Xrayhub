@@ -85,3 +85,5 @@ You can select a default route and define actions for individual domains or appl
 - **Block** — do not allow the corresponding traffic.
 
 For applications, the rule is set based on the executable file (`.exe`). Application rules take precedence over domain rules. Changes to the rules are saved automatically and are applied during the next connection.
+
+**Created by: frz** [frz](https://github.com/frz13)
